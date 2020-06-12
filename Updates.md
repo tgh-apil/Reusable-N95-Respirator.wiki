@@ -1,5 +1,3 @@
-Welcome to the Reusable-N95-Respirator wiki!
-
 # RNR Update Jun 12,2020
 
 Will: Importing the Focus Section from Readme.MD as starters
